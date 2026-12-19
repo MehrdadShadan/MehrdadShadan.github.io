@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehrdad Shadan, Data Analyst</title>
+<meta name="description" content="Data analyst portfolio of Mehrdad Shadan: Python, SQL, spreadsheets and Tableau projects from the Google Data Analytics Professional Certificate.">
+<meta property="og:title" content="Mehrdad Shadan, Data Analyst">
+<meta property="og:description" content="Data analysis projects in Python, SQL, spreadsheets and Tableau.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="top wrap">
+  <a class="mark" href="#">Mehrdad Shadan</a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="role">Data analyst working in Python, SQL and Tableau</p>
+      <h1>Mehrdad Shadan</h1>
+      <p class="lede">I clean, analyse and visualise data to answer real business questions. Below are the projects I built while earning the Google Data Analytics Professional Certificate.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="https://github.com/MehrdadShadan">GitHub profile</a>
+      </div>
+    </div>
+
+    <figure class="hero-chart" aria-labelledby="chart-cap">
+      <div class="chart-head">
+        <p class="chart-title">When do Chicago bike riders start their trips?</p>
+        <p class="chart-sub">Share of weekday rides by start hour, Dec 2025 – Nov 2026, 6.2M trips</p>
+        <ul class="legend">
+          <li><span class="sw member"></span>Members</li>
+          <li><span class="sw casual"></span>Casual riders</li>
+        </ul>
+      </div>
+      <div class="plot">
+        <svg id="hourChart" viewBox="0 0 560 260" role="img" aria-label="Line chart: members peak at 8:00 and 17:00; casual riders build through the afternoon and peak at 17:00."></svg>
+        <div class="tip" id="tip" hidden></div>
+      </div>
+      <figcaption id="chart-cap">Members show two commute peaks; casual riders don't. From my <a href="#cyclistic">Cyclistic case study</a>.</figcaption>
+    </figure>
+  </section>
+
+  <section id="projects" class="wrap section">
+    <h2>Projects</h2>
+
+    <article class="project feature" id="cyclistic">
+      <a class="shot" href="https://github.com/MehrdadShadan/cyclistic-bike-share-analysis" aria-label="Open the Cyclistic project on GitHub">
+        <img src="images/cyclistic-day.png" alt="Bar charts comparing members and casual riders by day of week" loading="lazy" width="1386" height="590">
+      </a>
+      <div class="project-body">
+        <p class="kicker">Capstone case study</p>
+        <h3>Cyclistic bike-share: members vs. casual riders</h3>
+        <p>How do annual members and casual riders use the bikes differently, and how can marketing convert casual riders into members? I cleaned and analysed 6.2 million real trips from Chicago's Divvy system.</p>
+        <ul class="facts">
+          <li><strong>27% longer</strong> rides by casual riders</li>
+          <li><strong>14×</strong> more casual rides in summer than in winter</li>
+          <li><strong>10 of 10</strong> top casual stations are on the lakefront</li>
+        </ul>
+        <ul class="tags" aria-label="Tools">
+          <li>Python</li><li>pandas</li><li>Matplotlib</li><li>Jupyter</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/MehrdadShadan/cyclistic-bike-share-analysis">Read the case study</a>
+          <a href="https://github.com/MehrdadShadan/cyclistic-bike-share-analysis/blob/main/cyclistic_analysis.ipynb">View the notebook</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="skills" class="wrap section">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>
+        <h3>Tools</h3>
+        <dl class="tools">
+          <dt>Python</dt><dd>pandas, Matplotlib, Jupyter notebooks</dd>
+          <dt>SQL</dt><dd>BigQuery: joins, aggregations, CTEs</dd>
+          <dt>Spreadsheets</dt><dd>Google Sheets and Excel: cleaning, pivot tables, formulas</dd>
+          <dt>Visualisation</dt><dd>Tableau, Matplotlib</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>How I work</h3>
+        <ol class="process">
+          <li><b>Ask</b> Define the business question and who it's for</li>
+          <li><b>Prepare</b> Find the data and check whether it can be trusted</li>
+          <li><b>Process</b> Clean it and document every change</li>
+          <li><b>Analyze</b> Find the patterns that answer the question</li>
+          <li><b>Share</b> Turn the results into clear charts and a story</li>
+          <li><b>Act</b> Recommend what to do next</li>
+        </ol>
+      </div>
+    </div>
+    <div class="cert">
+      <h3>Google Data Analytics Professional Certificate</h3>
+      <p>Issued by Google through Coursera. Nine courses covering data cleaning, SQL, spreadsheets, Tableau, Python and a capstone case study.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap section contact">
+    <h2>Let's talk</h2>
+    <p>I'm looking for a junior or entry-level data analyst role. The easiest way to reach me is through GitHub.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/MehrdadShadan">GitHub: MehrdadShadan</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Mehrdad Shadan, 2026</p>
+</footer>
+
+<script src="chart.js"></script>
+</body>
+</html>
