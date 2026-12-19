@@ -29,7 +29,7 @@
     <div class="hero-text">
       <p class="role">Data analyst in Łódź, Poland, working in Python, SQL and Tableau</p>
       <h1>Mehrdad Shadan</h1>
-      <p class="lede">I clean, analyse and visualise data to answer real business questions. Below are the projects I built while earning the Google Data Analytics Professional Certificate.</p>
+      <p class="lede">I clean, analyse and visualise data to answer real business questions. Below are the projects I built while earning Google's Data Analytics and Advanced Data Analytics certificates.</p>
       <div class="actions">
         <a class="btn primary" href="#projects">See my projects</a>
         <a class="btn" href="https://www.linkedin.com/in/mehrdad-shadan-84344b256/">LinkedIn</a>
@@ -57,12 +57,35 @@
   <section id="projects" class="wrap section">
     <h2>Projects</h2>
 
+    <article class="project feature" id="salifort">
+      <a class="shot" href="https://github.com/MehrdadShadan/salifort-employee-retention" aria-label="Open the Salifort Motors project on GitHub">
+        <img src="images/salifort-scatter.png" alt="Scatter plot of satisfaction versus monthly hours showing three groups of employees who left" loading="lazy" width="1153" height="703">
+      </a>
+      <div class="project-body">
+        <p class="kicker">Advanced capstone: machine learning</p>
+        <h3>Salifort Motors: predicting employee turnover</h3>
+        <p>Why do employees leave, and can HR spot it early? I cleaned 15,000 HR records, explored what drives turnover, and compared a logistic regression with a tuned random forest.</p>
+        <ul class="facts">
+          <li><strong>93%</strong> of leavers caught by the random forest (recall)</li>
+          <li><strong>0.98</strong> AUC on unseen test data</li>
+          <li><strong>1% vs. 100%</strong> leave rate with 3 vs. 7 projects</li>
+        </ul>
+        <ul class="tags" aria-label="Tools">
+          <li>Python</li><li>pandas</li><li>scikit-learn</li><li>Random forest</li><li>Logistic regression</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/MehrdadShadan/salifort-employee-retention">Read the project</a>
+          <a href="https://github.com/MehrdadShadan/salifort-employee-retention/blob/main/EXECUTIVE_SUMMARY.md">Executive summary</a>
+        </div>
+      </div>
+    </article>
+
     <article class="project feature" id="cyclistic">
       <a class="shot" href="https://github.com/MehrdadShadan/cyclistic-bike-share-analysis" aria-label="Open the Cyclistic project on GitHub">
         <img src="images/cyclistic-day.png" alt="Bar charts comparing members and casual riders by day of week" loading="lazy" width="1386" height="590">
       </a>
       <div class="project-body">
-        <p class="kicker">Capstone case study</p>
+        <p class="kicker">Data Analytics capstone: case study</p>
         <h3>Cyclistic bike-share: members vs. casual riders</h3>
         <p>How do annual members and casual riders use the bikes differently, and how can marketing convert casual riders into members? I cleaned and analysed 6.2 million real trips from Chicago's Divvy system.</p>
         <ul class="facts">
@@ -88,6 +111,7 @@
         <h3>Tools</h3>
         <dl class="tools">
           <dt>Python</dt><dd>pandas, Matplotlib, Jupyter notebooks</dd>
+          <dt>Modelling</dt><dd>scikit-learn: regression, random forest, cross-validation</dd>
           <dt>SQL</dt><dd>BigQuery: joins, aggregations, CTEs</dd>
           <dt>Spreadsheets</dt><dd>Google Sheets and Excel: cleaning, pivot tables, formulas</dd>
           <dt>Visualisation</dt><dd>Tableau, Matplotlib</dd>
@@ -105,9 +129,15 @@
         </ol>
       </div>
     </div>
-    <div class="cert">
-      <h3>Google Data Analytics Professional Certificate</h3>
-      <p>Issued by Google through Coursera. Nine courses covering data cleaning, SQL, spreadsheets, Tableau, Python and a capstone case study.</p>
+    <div class="certs">
+      <div class="cert">
+        <h3>Google Advanced Data Analytics Professional Certificate</h3>
+        <p>Issued by Google through Coursera, May 2026. Seven courses covering statistics, regression, machine learning and a capstone project.</p>
+      </div>
+      <div class="cert">
+        <h3>Google Data Analytics Professional Certificate</h3>
+        <p>Issued by Google through Coursera. Nine courses covering data cleaning, SQL, spreadsheets, Tableau, Python and a capstone case study.</p>
+      </div>
     </div>
   </section>
 

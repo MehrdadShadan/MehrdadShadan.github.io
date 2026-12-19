@@ -160,7 +160,9 @@ h3 { margin: 0 0 12px; font: 700 21px/1.25 var(--display); letter-spacing: -0.01
 .process li { counter-increment: step; display: grid; grid-template-columns: 28px 88px 1fr; color: var(--muted); }
 .process li::before { content: counter(step); font: 700 15px/1.6 var(--display); color: var(--member); }
 .process b { color: var(--ink); font-weight: 600; }
-.cert { margin-top: 48px; padding: 24px 28px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; }
+.project + .project { margin-top: 80px; }
+.certs { margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.cert { padding: 24px 28px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; }
 .cert p { margin: 0; color: var(--muted); }
 
 /* contact */
@@ -169,7 +171,7 @@ h3 { margin: 0 0 12px; font: 700 21px/1.25 var(--display); letter-spacing: -0.01
 .foot p { margin: 0; }
 
 @media (max-width: 860px) {
-  .hero, .project.feature, .skills { grid-template-columns: 1fr; }
+  .hero, .project.feature, .skills, .certs { grid-template-columns: 1fr; }
   .hero { padding: 24px 0 64px; gap: 40px; }
   .top nav { gap: 18px; }
   .process li { grid-template-columns: 24px 80px 1fr; }
