@@ -4,202 +4,247 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mehrdad Shadan, Data Analyst</title>
-<meta name="description" content="Data analyst portfolio of Mehrdad Shadan: Python, SQL, spreadsheets and Tableau projects from the Google Data Analytics Professional Certificate.">
+<meta name="description" content="Data analysis projects by Mehrdad Shadan, a Computer Science student in Łódź: Python, SQL and Tableau.">
 <meta property="og:title" content="Mehrdad Shadan, Data Analyst">
-<meta property="og:description" content="Data analysis projects in Python, SQL, spreadsheets and Tableau.">
+<meta property="og:description" content="Three data stories: bike-share riders, employee turnover and app churn.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#projects">Skip to projects</a>
 
-<header class="top wrap">
-  <a class="mark" href="#">Mehrdad Shadan</a>
-  <nav aria-label="Main">
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="name" href="#">Mehrdad Shadan</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-  <section class="hero wrap">
-    <div class="hero-text">
-      <p class="role">Data analyst in Łódź, Poland, working in Python, SQL and Tableau</p>
-      <h1>Mehrdad Shadan</h1>
-      <p class="lede">I clean, analyse and visualise data to answer real business questions. Below are the projects I built while earning Google's Data Analytics and Advanced Data Analytics certificates.</p>
-      <div class="actions">
-        <a class="btn primary" href="#projects">See my projects</a>
-        <a class="btn" href="https://www.linkedin.com/in/mehrdad-shadan-84344b256/">LinkedIn</a>
-        <a class="btn" href="https://github.com/MehrdadShadan">GitHub</a>
+  <section class="hero">
+    <svg class="hero-line" id="heroLine" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="wrap hero-in">
+      <h1>Mehrdad<br>Shadan</h1>
+      <p class="lede">Computer Science student in Łódź, looking for my first job as a junior data analyst. I use Python, SQL and Tableau to find out what is going on in the data.</p>
+      <p class="hero-links">
+        <a class="btn" href="#projects">See my projects</a>
+        <a href="https://www.linkedin.com/in/mehrdad-shadan-84344b256/">LinkedIn</a>
+        <a href="https://github.com/MehrdadShadan">GitHub</a>
+        <a href="https://public.tableau.com/app/profile/mehrdad.shadan">Tableau</a>
+      </p>
+      <p class="hero-note">The line in the background: when Chicago bike-share members start their weekday rides, hour by hour.</p>
+    </div>
+  </section>
+
+  <section class="overview" id="projects">
+    <div class="wrap">
+      <h2>Projects at a glance</h2>
+      <ul class="project-list">
+        <li>
+          <h3>Cyclistic bike-share</h3>
+          <p>Members ride at commuting hours, casual riders in the afternoon. 6.2 million trips.</p>
+          <p class="tools">Python, pandas, Tableau</p>
+          <p class="links"><a href="#cyclistic">Read the story</a><a href="https://github.com/MehrdadShadan/cyclistic-bike-share-analysis">GitHub</a></p>
+        </li>
+        <li>
+          <h3>Salifort employee turnover</h3>
+          <p>A random forest that finds 93% of the employees who leave.</p>
+          <p class="tools">Python, scikit-learn</p>
+          <p class="links"><a href="#salifort">Read the story</a><a href="https://github.com/MehrdadShadan/salifort-employee-retention">GitHub</a></p>
+        </li>
+        <li id="sql">
+          <h3>HR turnover in SQL</h3>
+          <p>16.6% of employees left, most often with too few or too many projects.</p>
+          <p class="tools">SQL, SQLite</p>
+          <p class="links"><a href="#salifort">Read the story</a><a href="https://github.com/MehrdadShadan/hr-attrition-sql">GitHub</a></p>
+        </li>
+        <li>
+          <h3>Waze user churn</h3>
+          <p>Churn falls from 40% to 0% as people drive on more days.</p>
+          <p class="tools">Python, statistics, XGBoost</p>
+          <p class="links"><a href="#waze">Read the story</a><a href="https://github.com/MehrdadShadan/waze-user-churn">GitHub</a></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Story 1: Cyclistic -->
+  <section class="story" id="cyclistic">
+    <div class="wrap story-head">
+      <p class="chapter">Story 1 of 3</p>
+      <h2>Who rides to work, and who rides for fun?</h2>
+      <p class="source">Cyclistic case study, capstone of the Google Data Analytics certificate. Python, pandas, Matplotlib, Tableau.</p>
+    </div>
+    <div class="wrap scrolly" data-chart="line">
+      <div class="graphic">
+        <figure class="sticky">
+          <p class="fig-title" data-title>Weekday rides by start hour (% of each group's rides)</p>
+          <ul class="legend">
+            <li><span class="sw member"></span>Members</li>
+            <li><span class="sw casual"></span>Casual riders</li>
+          </ul>
+          <svg id="lineChart" viewBox="0 0 600 360" role="img" aria-label="Line chart of weekday rides by start hour for members and casual riders"></svg>
+        </figure>
+      </div>
+      <div class="steps">
+        <div class="step" data-step="0">
+          <p>Cyclistic is a made-up bike-share company from the course, but the trips are real: they come from Divvy in Chicago. Marketing wants to turn casual riders into annual members, so first we need to know how the two groups ride differently.</p>
+          <p>I cleaned <b>6.2 million trips</b> from December 2025 to November 2026.</p>
+        </div>
+        <div class="step" data-step="1">
+          <p><b class="c-member">Members</b> have two clear peaks: <b>8:00</b> and <b>17:00</b>. That looks like people riding to work and back home.</p>
+        </div>
+        <div class="step" data-step="2">
+          <p><b class="c-casual">Casual riders</b> have no morning peak. Their rides slowly grow through the afternoon, which looks more like free time.</p>
+        </div>
+        <div class="step" data-step="3">
+          <p>Other things I found:</p>
+          <ul class="facts">
+            <li><b>27%</b> longer trips for casual riders</li>
+            <li><b>14×</b> more casual rides in summer than in winter</li>
+            <li><b>10 of 10</b> top casual stations are on the lakefront</li>
+          </ul>
+          <p>My recommendations: a summer and weekend membership offer, ads at the lakefront leisure spots, and showing casual riders how much they would save on long rides.</p>
+          <p class="links"><a href="https://github.com/MehrdadShadan/cyclistic-bike-share-analysis">Project on GitHub</a><a href="https://public.tableau.com/app/profile/mehrdad.shadan/viz/CyclisticBike-ShareAnalysis_17976702301580/CyclisticHowMembersandCasualRidersUsetheBikes">Tableau dashboard</a></p>
+        </div>
       </div>
     </div>
-
-    <figure class="hero-chart" aria-labelledby="chart-cap">
-      <div class="chart-head">
-        <p class="chart-title">When do Chicago bike riders start their trips?</p>
-        <p class="chart-sub">Share of weekday rides by start hour, Dec 2025 – Nov 2026, 6.2M trips</p>
-        <ul class="legend">
-          <li><span class="sw member"></span>Members</li>
-          <li><span class="sw casual"></span>Casual riders</li>
-        </ul>
-      </div>
-      <div class="plot">
-        <svg id="hourChart" viewBox="0 0 560 260" role="img" aria-label="Line chart: members peak at 8:00 and 17:00; casual riders build through the afternoon and peak at 17:00."></svg>
-        <div class="tip" id="tip" hidden></div>
-      </div>
-      <figcaption id="chart-cap">Members show two commute peaks; casual riders don't. From my <a href="#cyclistic">Cyclistic case study</a>.</figcaption>
-    </figure>
   </section>
 
-  <section id="projects" class="wrap section">
-    <h2>Projects</h2>
-
-    <article class="project feature" id="salifort">
-      <a class="shot" href="https://github.com/MehrdadShadan/salifort-employee-retention" aria-label="Open the Salifort Motors project on GitHub">
-        <img src="images/salifort-scatter.png" alt="Scatter plot of satisfaction versus monthly hours showing three groups of employees who left" loading="lazy" width="1153" height="703">
-      </a>
-      <div class="project-body">
-        <p class="kicker">Advanced capstone: machine learning</p>
-        <h3>Salifort Motors: predicting employee turnover</h3>
-        <p>Why do employees leave, and can HR spot it early? I cleaned 15,000 HR records, explored what drives turnover, and compared a logistic regression with a tuned random forest.</p>
-        <ul class="facts">
-          <li><strong>93%</strong> of leavers caught by the random forest (recall)</li>
-          <li><strong>0.98</strong> AUC on unseen test data</li>
-          <li><strong>1% vs. 100%</strong> leave rate with 3 vs. 7 projects</li>
-        </ul>
-        <ul class="tags" aria-label="Tools">
-          <li>Python</li><li>pandas</li><li>scikit-learn</li><li>Random forest</li><li>Logistic regression</li>
-        </ul>
-        <div class="links">
-          <a href="https://github.com/MehrdadShadan/salifort-employee-retention">Read the project</a>
-          <a href="https://github.com/MehrdadShadan/salifort-employee-retention/blob/main/EXECUTIVE_SUMMARY.md">Executive summary</a>
+  <!-- Story 2: HR turnover (Salifort + SQL) -->
+  <section class="story" id="salifort">
+    <div class="wrap story-head">
+      <p class="chapter">Story 2 of 3</p>
+      <h2>Why do employees leave a company?</h2>
+      <p class="source">Salifort Motors, capstone of the Google Advanced Data Analytics certificate, plus a SQL practice project on the same data. Python, scikit-learn, SQLite.</p>
+    </div>
+    <div class="wrap scrolly" data-chart="hr">
+      <div class="graphic">
+        <figure class="sticky">
+          <p class="fig-title" data-title></p>
+          <svg id="hrChart" viewBox="0 0 600 360" role="img" aria-label="Bar chart of employee turnover"></svg>
+        </figure>
+      </div>
+      <div class="steps">
+        <div class="step" data-step="0">
+          <p>Salifort Motors is a made-up company from the course. Its HR team wants to know why people leave. The data had 14,999 rows, but <b>3,008 were duplicates</b>, so I worked with <b>11,991 employees</b>.</p>
+          <p><b class="c-casual">16.6%</b> of them left the company.</p>
+        </div>
+        <div class="step" data-step="1">
+          <p>The number of projects tells a lot. With <b>3 projects</b> almost nobody left (1%). With <b>2</b> or <b>6</b> projects about half left, and with <b>7</b> projects everyone left.</p>
+          <p>So both too little and too much work go together with leaving.</p>
+        </div>
+        <div class="step" data-step="2">
+          <p>Monthly hours show the same pattern. People working <b>under 150</b> or <b>250+ hours</b> a month left much more often than people in the middle.</p>
+        </div>
+        <div class="step" data-step="3">
+          <p>Salary matters too: <b>20.5%</b> of low-salary employees left, against <b>4.8%</b> with a high salary.</p>
+          <p>I answered these questions with SQL queries like this one:</p>
+          <pre class="code"><code>SELECT salary,
+       ROUND(100.0 * AVG("left"), 1) AS turnover_pct
+FROM employees_clean
+GROUP BY salary;</code></pre>
+        </div>
+        <div class="step" data-step="4">
+          <p>Then I built models in Python to predict who might leave. A random forest worked best:</p>
+          <ul class="facts">
+            <li><b>93%</b> of leavers found (recall)</li>
+            <li><b>0.98</b> AUC on test data</li>
+          </ul>
+          <p class="links"><a href="https://github.com/MehrdadShadan/salifort-employee-retention">Python project</a><a href="https://github.com/MehrdadShadan/hr-attrition-sql">SQL project</a></p>
         </div>
       </div>
-    </article>
-
-    <article class="project feature" id="waze">
-      <a class="shot" href="https://github.com/MehrdadShadan/waze-user-churn" aria-label="Open the Waze project on GitHub">
-        <img src="images/waze-churn.png" alt="Bar chart: churn rate falls from 40 percent at zero driving days to zero at thirty driving days" loading="lazy" width="1282" height="565">
-      </a>
-      <div class="project-body">
-        <p class="kicker">Advanced course projects: statistics to ML</p>
-        <h3>Waze: understanding and predicting user churn</h3>
-        <p>Why do users stop using Waze? Across four course projects I explored 14,299 users, ran a hypothesis test, built a logistic regression and compared random forest with XGBoost.</p>
-        <ul class="facts">
-          <li><strong>40% → 0%</strong> churn from 0 to 30 driving days a month</li>
-          <li><strong>2×</strong> churn for drivers covering 1,000+ km per driving day</li>
-          <li><strong>p = 0.094</strong>: no iPhone vs. Android difference in drives</li>
-        </ul>
-        <ul class="tags" aria-label="Tools">
-          <li>Python</li><li>SciPy</li><li>scikit-learn</li><li>XGBoost</li><li>Hypothesis testing</li>
-        </ul>
-        <div class="links">
-          <a href="https://github.com/MehrdadShadan/waze-user-churn">Read the project</a>
-          <a href="https://github.com/MehrdadShadan/waze-user-churn/blob/main/waze_churn_analysis.ipynb">View the notebook</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="project feature" id="cyclistic">
-      <a class="shot" href="https://github.com/MehrdadShadan/cyclistic-bike-share-analysis" aria-label="Open the Cyclistic project on GitHub">
-        <img src="images/cyclistic-day.png" alt="Bar charts comparing members and casual riders by day of week" loading="lazy" width="1386" height="590">
-      </a>
-      <div class="project-body">
-        <p class="kicker">Data Analytics capstone: case study</p>
-        <h3>Cyclistic bike-share: members vs. casual riders</h3>
-        <p>How do annual members and casual riders use the bikes differently, and how can marketing convert casual riders into members? I cleaned and analysed 6.2 million real trips from Chicago's Divvy system.</p>
-        <ul class="facts">
-          <li><strong>27% longer</strong> rides by casual riders</li>
-          <li><strong>14×</strong> more casual rides in summer than in winter</li>
-          <li><strong>10 of 10</strong> top casual stations are on the lakefront</li>
-        </ul>
-        <ul class="tags" aria-label="Tools">
-          <li>Python</li><li>pandas</li><li>Matplotlib</li><li>Jupyter</li>
-        </ul>
-        <div class="links">
-          <a href="https://github.com/MehrdadShadan/cyclistic-bike-share-analysis">Read the case study</a>
-          <a href="https://github.com/MehrdadShadan/cyclistic-bike-share-analysis/blob/main/cyclistic_analysis.ipynb">View the notebook</a>
-          <a href="https://public.tableau.com/app/profile/mehrdad.shadan/viz/CyclisticBike-ShareAnalysis_17976702301580/CyclisticHowMembersandCasualRidersUsetheBikes">Open the Tableau dashboard</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="project" id="sql">
-      <div class="project-body">
-        <p class="kicker">SQL practice project</p>
-        <h3>HR employee turnover in SQL</h3>
-        <p>The same HR data as the Salifort project, answered with SQL only. I removed 3,008 duplicate rows and wrote 10 queries on 11,991 employees to see who leaves.</p>
-        <ul class="facts">
-          <li><strong>16.6%</strong> overall turnover</li>
-          <li><strong>54% and 45%</strong> turnover with 2 or 6 projects, against 1% with 3</li>
-          <li><strong>20.5% vs. 4.8%</strong> turnover for low vs. high salary</li>
-        </ul>
-        <ul class="tags" aria-label="Tools">
-          <li>SQL</li><li>SQLite</li><li>GROUP BY</li><li>CASE</li><li>Window functions</li>
-        </ul>
-        <div class="links">
-          <a href="https://github.com/MehrdadShadan/hr-attrition-sql">Read the project</a>
-          <a href="https://github.com/MehrdadShadan/hr-attrition-sql/blob/main/sql/analysis.sql">View the SQL queries</a>
-        </div>
-      </div>
-    </article>
+    </div>
   </section>
 
-  <section id="skills" class="wrap section">
-    <h2>Skills</h2>
-    <div class="skills">
+  <!-- Story 3: Waze -->
+  <section class="story" id="waze">
+    <div class="wrap story-head">
+      <p class="chapter">Story 3 of 3</p>
+      <h2>Which users stop using Waze?</h2>
+      <p class="source">Course projects of the Google Advanced Data Analytics certificate. Python, SciPy, scikit-learn, XGBoost.</p>
+    </div>
+    <div class="wrap scrolly" data-chart="waze">
+      <div class="graphic">
+        <figure class="sticky">
+          <p class="fig-title" data-title></p>
+          <svg id="wazeChart" viewBox="0 0 600 360" role="img" aria-label="Bar chart of Waze user churn"></svg>
+        </figure>
+      </div>
+      <div class="steps">
+        <div class="step" data-step="0">
+          <p>Waze wants to keep its users. In this course dataset I looked at one month of data for <b>14,299 users</b>. <b class="c-casual">17.7%</b> of them churned, which means they stopped using the app.</p>
+        </div>
+        <div class="step" data-step="1">
+          <p>Users who drove on <b>few days</b> churned the most: <b>40%</b> of users with 0 driving days stopped using the app.</p>
+        </div>
+        <div class="step" data-step="2">
+          <p>Users who drove almost <b>every day</b> nearly never left. At 30 driving days churn was <b>0%</b>.</p>
+        </div>
+        <div class="step" data-step="3">
+          <p>Long-distance drivers are a risk group. Users covering <b>over 1,000 km</b> per driving day churned <b>34.4%</b> of the time, more than twice as often as everyone else.</p>
+        </div>
+        <div class="step" data-step="4">
+          <p>I also tested if iPhone and Android users drive differently. The t-test gave <b>p = 0.094</b>, so I found no significant difference.</p>
+          <p>Finally I compared logistic regression, random forest and XGBoost for predicting churn.</p>
+          <p class="links"><a href="https://github.com/MehrdadShadan/waze-user-churn">Project on GitHub</a><a href="https://github.com/MehrdadShadan/waze-user-churn/blob/main/waze_churn_analysis.ipynb">Notebook</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="block about">
+    <div class="wrap about-in">
       <div>
-        <h3>Tools</h3>
-        <dl class="tools">
-          <dt>Python</dt><dd>pandas, Matplotlib, Jupyter notebooks</dd>
-          <dt>Modelling</dt><dd>scikit-learn and XGBoost: regression, tree models, cross-validation</dd>
-          <dt>Statistics</dt><dd>Hypothesis testing, t-tests, confidence intervals</dd>
-          <dt>SQL</dt><dd>BigQuery: joins, aggregations, CTEs</dd>
-          <dt>Spreadsheets</dt><dd>Google Sheets and Excel: cleaning, pivot tables, formulas</dd>
-          <dt>Visualisation</dt><dd>Tableau, Matplotlib</dd>
-        </dl>
+        <h2>About me</h2>
+        <p>I live in Łódź. I studied medicine for three years before I moved to Computer Science, and it taught me to think scientifically and check the evidence before drawing conclusions.</p>
+        <p>Next to my studies I work full-time at UPS, where I use the warehouse management system every day and help train new international coworkers on it.</p>
+        <p class="muted">Persian (native), English (fluent), Polish (used every day at work).</p>
       </div>
-      <div>
-        <h3>How I work</h3>
-        <ol class="process">
-          <li><b>Ask</b> Define the business question and who it's for</li>
-          <li><b>Prepare</b> Find the data and check whether it can be trusted</li>
-          <li><b>Process</b> Clean it and document every change</li>
-          <li><b>Analyze</b> Find the patterns that answer the question</li>
-          <li><b>Share</b> Turn the results into clear charts and a story</li>
-          <li><b>Act</b> Recommend what to do next</li>
-        </ol>
-      </div>
-    </div>
-    <div class="certs">
-      <div class="cert">
-        <h3>Google Advanced Data Analytics Professional Certificate</h3>
-        <p>Issued by Google through Coursera, May 2026. Seven courses covering statistics, regression, machine learning and a capstone project.</p>
-      </div>
-      <div class="cert">
-        <h3>Google Data Analytics Professional Certificate</h3>
-        <p>Issued by Google through Coursera. Nine courses covering data cleaning, SQL, spreadsheets, Tableau, Python and a capstone case study.</p>
-      </div>
+      <ol class="timeline">
+        <li><span class="when">2020–2024</span><span class="what">Medicine studies</span></li>
+        <li><span class="when">2024</span><span class="what">Started Computer Science (engineering) at AHE in Łódź, graduating 2028</span></li>
+        <li><span class="when">Oct 2024</span><span class="what">Started full-time at UPS</span></li>
+        <li><span class="when">2026</span><span class="what">Google Data Analytics and Google Advanced Data Analytics certificates</span></li>
+      </ol>
     </div>
   </section>
 
-  <section id="contact" class="wrap section contact">
-    <h2>Let's talk</h2>
-    <p>I'm looking for a junior or entry-level data analyst role in Poland. The best way to reach me is a message on LinkedIn.</p>
-    <div class="actions">
-      <a class="btn primary" href="https://www.linkedin.com/in/mehrdad-shadan-84344b256/">Message me on LinkedIn</a>
-      <a class="btn" href="https://github.com/MehrdadShadan">GitHub</a>
+  <section id="skills" class="block">
+    <div class="wrap">
+      <h2>Tools I use</h2>
+      <dl class="skills">
+        <div><dt>Python</dt><dd>pandas, NumPy, Matplotlib, Jupyter</dd></div>
+        <div><dt>Machine learning</dt><dd>scikit-learn, XGBoost, cross-validation</dd></div>
+        <div><dt>Statistics</dt><dd>Hypothesis testing, confidence intervals, regression</dd></div>
+        <div><dt>SQL</dt><dd>SQLite, BigQuery: GROUP BY, CASE, joins, window functions</dd></div>
+        <div><dt>Visualisation</dt><dd>Tableau, Matplotlib</dd></div>
+        <div><dt>Other</dt><dd>Excel, Google Sheets, Git and GitHub</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact" class="block contact">
+    <div class="wrap">
+      <h2>Let's talk</h2>
+      <p>I'm looking for a junior or entry-level data analyst job in Poland. The easiest way to reach me is a message on LinkedIn.</p>
+      <p><a class="btn" href="https://www.linkedin.com/in/mehrdad-shadan-84344b256/">Message me on LinkedIn</a></p>
     </div>
   </section>
 </main>
 
-<footer class="wrap foot">
-  <p>Mehrdad Shadan, 2026</p>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Mehrdad Shadan, 2026</p>
+    <p><a href="https://github.com/MehrdadShadan">GitHub</a><a href="https://www.linkedin.com/in/mehrdad-shadan-84344b256/">LinkedIn</a><a href="https://public.tableau.com/app/profile/mehrdad.shadan">Tableau</a></p>
+  </div>
 </footer>
 
-<script src="chart.js"></script>
+<script src="story.js"></script>
 </body>
 </html>
