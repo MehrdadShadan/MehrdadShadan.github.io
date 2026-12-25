@@ -79,7 +79,7 @@ h1 {
 .overview { padding: 88px 0; background: var(--paper); border-bottom: 1px solid var(--line); }
 .overview h2 { font-size: clamp(34px, 4.4vw, 56px); margin-bottom: 32px; }
 .project-list { list-style: none; margin: 0; padding: 0; }
-.project-list li { display: grid; grid-template-columns: 4fr 5fr 3fr auto; gap: 8px 32px; align-items: baseline; padding: 20px 0; border-top: 1px solid var(--line); }
+.project-list li { display: grid; grid-template-columns: 4fr 5fr 3fr 190px; gap: 8px 32px; align-items: baseline; padding: 20px 0; border-top: 1px solid var(--line); }
 .project-list h3 { margin: 0; font-size: 21px; font-weight: 800; line-height: 1.25; }
 .project-list p { margin: 0; }
 .project-list .tools { color: var(--muted); font-size: 16px; }
